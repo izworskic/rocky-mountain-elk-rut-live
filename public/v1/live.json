@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-01T04:07:36.543Z",
-  "localDate": "2026-11-30",
+  "generatedAt": "2026-12-01T22:43:30.751Z",
+  "localDate": "2026-12-01",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
   "mode": "live",
   "dataNote": "Live NWS hourly forecasts are blended with the NPS rut-season baseline for decision support.",
   "errors": [],
   "primary": {
-    "key": "2026-12-01-dawn",
+    "key": "2026-12-01-dusk",
     "date": "Tue, Dec 1",
     "ymd": "2026-12-01",
-    "period": "Dawn",
-    "start": "2026-12-01T12:50:56.000Z",
-    "end": "2026-12-01T15:20:56.000Z",
-    "anchor": "2026-12-01T14:05:56.000Z",
-    "startLabel": "5:50 AM MST",
-    "endLabel": "8:20 AM MST",
-    "anchorLabel": "7:05 AM MST",
-    "arrival": "2026-12-01T12:20:56.000Z",
-    "arrivalLabel": "5:20 AM MST",
+    "period": "Dusk",
+    "start": "2026-12-01T22:21:45.000Z",
+    "end": "2026-12-02T01:06:45.000Z",
+    "anchor": "2026-12-01T23:36:45.000Z",
+    "startLabel": "3:21 PM MST",
+    "endLabel": "6:06 PM MST",
+    "anchorLabel": "4:36 PM MST",
+    "arrival": "2026-12-01T21:51:45.000Z",
+    "arrivalLabel": "2:51 PM MST",
     "rutSeasonScore": 14,
     "score": 38,
     "label": "Off peak",
@@ -27,60 +27,23 @@
     "weather": {
       "east": {
         "score": 100,
-        "temperature": 32,
-        "windMph": 8,
-        "precipChance": 3,
+        "temperature": 43,
+        "windMph": 7,
+        "precipChance": 0,
         "summary": "Mostly Sunny",
         "hazard": null
       },
       "west": {
-        "score": 89,
-        "temperature": 19,
-        "windMph": 3,
-        "precipChance": 11,
-        "summary": "Mostly Sunny",
+        "score": 100,
+        "temperature": 38,
+        "windMph": 6,
+        "precipChance": 0,
+        "summary": "Partly Sunny",
         "hazard": null
       }
     }
   },
   "windows": [
-    {
-      "key": "2026-12-01-dawn",
-      "date": "Tue, Dec 1",
-      "ymd": "2026-12-01",
-      "period": "Dawn",
-      "start": "2026-12-01T12:50:56.000Z",
-      "end": "2026-12-01T15:20:56.000Z",
-      "anchor": "2026-12-01T14:05:56.000Z",
-      "startLabel": "5:50 AM MST",
-      "endLabel": "8:20 AM MST",
-      "anchorLabel": "7:05 AM MST",
-      "arrival": "2026-12-01T12:20:56.000Z",
-      "arrivalLabel": "5:20 AM MST",
-      "rutSeasonScore": 14,
-      "score": 38,
-      "label": "Off peak",
-      "bestZone": "east",
-      "confidence": "High",
-      "weather": {
-        "east": {
-          "score": 100,
-          "temperature": 32,
-          "windMph": 8,
-          "precipChance": 3,
-          "summary": "Mostly Sunny",
-          "hazard": null
-        },
-        "west": {
-          "score": 89,
-          "temperature": 19,
-          "windMph": 3,
-          "precipChance": 11,
-          "summary": "Mostly Sunny",
-          "hazard": null
-        }
-      }
-    },
     {
       "key": "2026-12-01-dusk",
       "date": "Tue, Dec 1",
@@ -98,11 +61,11 @@
       "score": 38,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium-high",
+      "confidence": "High",
       "weather": {
         "east": {
           "score": 100,
-          "temperature": 44,
+          "temperature": 43,
           "windMph": 7,
           "precipChance": 0,
           "summary": "Mostly Sunny",
@@ -110,7 +73,7 @@
         },
         "west": {
           "score": 100,
-          "temperature": 39,
+          "temperature": 38,
           "windMph": 6,
           "precipChance": 0,
           "summary": "Partly Sunny",
@@ -135,21 +98,21 @@
       "score": 38,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium-high",
+      "confidence": "High",
       "weather": {
         "east": {
           "score": 100,
-          "temperature": 32,
-          "windMph": 2,
+          "temperature": 34,
+          "windMph": 3,
           "precipChance": 1,
           "summary": "Partly Sunny",
           "hazard": null
         },
         "west": {
           "score": 98,
-          "temperature": 21,
-          "windMph": 2,
-          "precipChance": 1,
+          "temperature": 23,
+          "windMph": 3,
+          "precipChance": 0,
           "summary": "Partly Sunny",
           "hazard": null
         }
@@ -169,16 +132,16 @@
       "arrival": "2026-12-02T21:51:31.000Z",
       "arrivalLabel": "2:51 PM MST",
       "rutSeasonScore": 14,
-      "score": 37,
+      "score": 38,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium",
+      "confidence": "Medium-high",
       "weather": {
         "east": {
-          "score": 95,
-          "temperature": 46,
-          "windMph": 2,
-          "precipChance": 23,
+          "score": 100,
+          "temperature": 45,
+          "windMph": 1,
+          "precipChance": 7,
           "summary": "Partly Sunny",
           "hazard": null
         },
@@ -186,8 +149,8 @@
           "score": 95,
           "temperature": 42,
           "windMph": 3,
-          "precipChance": 22,
-          "summary": "Partly Sunny",
+          "precipChance": 14,
+          "summary": "Slight Chance Snow Showers",
           "hazard": null
         }
       }
@@ -206,24 +169,24 @@
       "arrival": "2026-12-03T12:22:56.000Z",
       "arrivalLabel": "5:22 AM MST",
       "rutSeasonScore": 14,
-      "score": 34,
+      "score": 35,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium",
+      "confidence": "Medium-high",
       "weather": {
         "east": {
-          "score": 86,
-          "temperature": 28,
-          "windMph": 0,
-          "precipChance": 34,
+          "score": 88,
+          "temperature": 30,
+          "windMph": 1,
+          "precipChance": 47,
           "summary": "Chance Snow Showers",
           "hazard": null
         },
         "west": {
           "score": 93,
-          "temperature": 20,
-          "windMph": 0,
-          "precipChance": 25,
+          "temperature": 22,
+          "windMph": 1,
+          "precipChance": 27,
           "summary": "Chance Snow Showers",
           "hazard": null
         }
@@ -246,22 +209,59 @@
       "score": 38,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Lower",
+      "confidence": "Medium",
       "weather": {
         "east": {
           "score": 100,
-          "temperature": 41,
-          "windMph": 3,
-          "precipChance": 4,
+          "temperature": 42,
+          "windMph": 2,
+          "precipChance": 2,
           "summary": "Mostly Sunny",
           "hazard": null
         },
         "west": {
           "score": 100,
-          "temperature": 37,
-          "windMph": 2,
-          "precipChance": 5,
+          "temperature": 38,
+          "windMph": 4,
+          "precipChance": 3,
           "summary": "Mostly Sunny",
+          "hazard": null
+        }
+      }
+    },
+    {
+      "key": "2026-12-04-dawn",
+      "date": "Fri, Dec 4",
+      "ymd": "2026-12-04",
+      "period": "Dawn",
+      "start": "2026-12-04T12:53:54.000Z",
+      "end": "2026-12-04T15:23:54.000Z",
+      "anchor": "2026-12-04T14:08:54.000Z",
+      "startLabel": "5:53 AM MST",
+      "endLabel": "8:23 AM MST",
+      "anchorLabel": "7:08 AM MST",
+      "arrival": "2026-12-04T12:23:54.000Z",
+      "arrivalLabel": "5:23 AM MST",
+      "rutSeasonScore": 14,
+      "score": 38,
+      "label": "Off peak",
+      "bestZone": "east",
+      "confidence": "Medium",
+      "weather": {
+        "east": {
+          "score": 100,
+          "temperature": 30,
+          "windMph": 5,
+          "precipChance": 1,
+          "summary": "Partly Sunny",
+          "hazard": null
+        },
+        "west": {
+          "score": 94,
+          "temperature": 19,
+          "windMph": 1,
+          "precipChance": 1,
+          "summary": "Partly Sunny",
           "hazard": null
         }
       }
@@ -335,7 +335,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 40,
+      "score": 42,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -354,7 +354,7 @@
       "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
       "lat": 40.371,
       "lon": -105.853,
-      "score": 39,
+      "score": 42,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -413,7 +413,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 40,
+      "score": 42,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -465,12 +465,12 @@
     {
       "zone": "east",
       "url": "https://api.weather.gov/gridpoints/BOU/44,91/forecast/hourly",
-      "updated": "2026-11-30T18:46:24+00:00"
+      "updated": "2026-12-01T18:46:36+00:00"
     },
     {
       "zone": "west",
       "url": "https://api.weather.gov/gridpoints/BOU/35,89/forecast/hourly",
-      "updated": "2026-11-30T18:46:24+00:00"
+      "updated": "2026-12-01T18:46:36+00:00"
     }
   ],
   "schemaVersion": 1
