@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:51:06.937Z",
+  "generatedAt": "2026-12-05T18:43:57.004Z",
   "localDate": "2026-12-05",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -7,18 +7,18 @@
   "dataNote": "Live NWS hourly forecasts are blended with the NPS rut-season baseline for decision support.",
   "errors": [],
   "primary": {
-    "key": "2026-12-05-dawn",
+    "key": "2026-12-05-dusk",
     "date": "Sat, Dec 5",
     "ymd": "2026-12-05",
-    "period": "Dawn",
-    "start": "2026-12-05T12:54:51.000Z",
-    "end": "2026-12-05T15:24:51.000Z",
-    "anchor": "2026-12-05T14:09:51.000Z",
-    "startLabel": "5:54 AM MST",
-    "endLabel": "8:24 AM MST",
-    "anchorLabel": "7:09 AM MST",
-    "arrival": "2026-12-05T12:24:51.000Z",
-    "arrivalLabel": "5:24 AM MST",
+    "period": "Dusk",
+    "start": "2026-12-05T22:21:03.000Z",
+    "end": "2026-12-06T01:06:03.000Z",
+    "anchor": "2026-12-05T23:36:03.000Z",
+    "startLabel": "3:21 PM MST",
+    "endLabel": "6:06 PM MST",
+    "anchorLabel": "4:36 PM MST",
+    "arrival": "2026-12-05T21:51:03.000Z",
+    "arrivalLabel": "2:51 PM MST",
     "rutSeasonScore": 14,
     "score": 32,
     "label": "Off peak",
@@ -27,60 +27,23 @@
     "weather": {
       "east": {
         "score": 78,
-        "temperature": 27,
-        "windMph": 2,
-        "precipChance": 68,
+        "temperature": 25,
+        "windMph": 5,
+        "precipChance": 65,
         "summary": "Snow Showers Likely",
         "hazard": null
       },
       "west": {
         "score": 78,
-        "temperature": 20,
-        "windMph": 2,
-        "precipChance": 55,
+        "temperature": 22,
+        "windMph": 6,
+        "precipChance": 60,
         "summary": "Snow Showers Likely",
         "hazard": null
       }
     }
   },
   "windows": [
-    {
-      "key": "2026-12-05-dawn",
-      "date": "Sat, Dec 5",
-      "ymd": "2026-12-05",
-      "period": "Dawn",
-      "start": "2026-12-05T12:54:51.000Z",
-      "end": "2026-12-05T15:24:51.000Z",
-      "anchor": "2026-12-05T14:09:51.000Z",
-      "startLabel": "5:54 AM MST",
-      "endLabel": "8:24 AM MST",
-      "anchorLabel": "7:09 AM MST",
-      "arrival": "2026-12-05T12:24:51.000Z",
-      "arrivalLabel": "5:24 AM MST",
-      "rutSeasonScore": 14,
-      "score": 32,
-      "label": "Off peak",
-      "bestZone": "east",
-      "confidence": "High",
-      "weather": {
-        "east": {
-          "score": 78,
-          "temperature": 27,
-          "windMph": 2,
-          "precipChance": 68,
-          "summary": "Snow Showers Likely",
-          "hazard": null
-        },
-        "west": {
-          "score": 78,
-          "temperature": 20,
-          "windMph": 2,
-          "precipChance": 55,
-          "summary": "Snow Showers Likely",
-          "hazard": null
-        }
-      }
-    },
     {
       "key": "2026-12-05-dusk",
       "date": "Sat, Dec 5",
@@ -262,6 +225,43 @@
           "windMph": 4,
           "precipChance": 9,
           "summary": "Sunny",
+          "hazard": null
+        }
+      }
+    },
+    {
+      "key": "2026-12-08-dawn",
+      "date": "Tue, Dec 8",
+      "ymd": "2026-12-08",
+      "period": "Dawn",
+      "start": "2026-12-08T12:57:35.000Z",
+      "end": "2026-12-08T15:27:35.000Z",
+      "anchor": "2026-12-08T14:12:35.000Z",
+      "startLabel": "5:57 AM MST",
+      "endLabel": "8:27 AM MST",
+      "anchorLabel": "7:12 AM MST",
+      "arrival": "2026-12-08T12:27:35.000Z",
+      "arrivalLabel": "5:27 AM MST",
+      "rutSeasonScore": 14,
+      "score": 36,
+      "label": "Off peak",
+      "bestZone": "east",
+      "confidence": "Lower",
+      "weather": {
+        "east": {
+          "score": 94,
+          "temperature": 16,
+          "windMph": 7,
+          "precipChance": 1,
+          "summary": "Sunny",
+          "hazard": null
+        },
+        "west": {
+          "score": 90,
+          "temperature": 3,
+          "windMph": 1,
+          "precipChance": 2,
+          "summary": "Mostly Sunny",
           "hazard": null
         }
       }
