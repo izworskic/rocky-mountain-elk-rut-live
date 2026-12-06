@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:43:57.004Z",
+  "generatedAt": "2026-12-06T00:37:59.543Z",
   "localDate": "2026-12-05",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -27,18 +27,18 @@
     "weather": {
       "east": {
         "score": 78,
-        "temperature": 25,
-        "windMph": 5,
-        "precipChance": 65,
-        "summary": "Snow Showers Likely",
+        "temperature": 24,
+        "windMph": 3,
+        "precipChance": 55,
+        "summary": "Light Snow Likely",
         "hazard": null
       },
       "west": {
-        "score": 78,
-        "temperature": 22,
-        "windMph": 6,
-        "precipChance": 60,
-        "summary": "Snow Showers Likely",
+        "score": 82,
+        "temperature": 20,
+        "windMph": 3,
+        "precipChance": 47,
+        "summary": "Chance Light Snow",
         "hazard": null
       }
     }
@@ -65,18 +65,18 @@
       "weather": {
         "east": {
           "score": 78,
-          "temperature": 25,
-          "windMph": 5,
-          "precipChance": 65,
-          "summary": "Snow Showers Likely",
+          "temperature": 24,
+          "windMph": 3,
+          "precipChance": 55,
+          "summary": "Light Snow Likely",
           "hazard": null
         },
         "west": {
-          "score": 78,
-          "temperature": 22,
-          "windMph": 6,
-          "precipChance": 60,
-          "summary": "Snow Showers Likely",
+          "score": 82,
+          "temperature": 20,
+          "windMph": 3,
+          "precipChance": 47,
+          "summary": "Chance Light Snow",
           "hazard": null
         }
       }
@@ -98,21 +98,21 @@
       "score": 30,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium-high",
+      "confidence": "High",
       "weather": {
         "east": {
           "score": 72,
           "temperature": 20,
-          "windMph": 4,
-          "precipChance": 73,
-          "summary": "Light Snow Likely",
+          "windMph": 3,
+          "precipChance": 76,
+          "summary": "Light Snow",
           "hazard": null
         },
         "west": {
           "score": 70,
           "temperature": 11,
           "windMph": 2,
-          "precipChance": 60,
+          "precipChance": 67,
           "summary": "Light Snow Likely",
           "hazard": null
         }
@@ -139,17 +139,17 @@
       "weather": {
         "east": {
           "score": 86,
-          "temperature": 26,
+          "temperature": 25,
           "windMph": 2,
-          "precipChance": 35,
+          "precipChance": 31,
           "summary": "Chance Light Snow",
           "hazard": null
         },
         "west": {
           "score": 93,
           "temperature": 21,
-          "windMph": 2,
-          "precipChance": 24,
+          "windMph": 1,
+          "precipChance": 20,
           "summary": "Chance Light Snow",
           "hazard": null
         }
@@ -172,23 +172,23 @@
       "score": 36,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium",
+      "confidence": "Medium-high",
       "weather": {
         "east": {
           "score": 94,
           "temperature": 17,
-          "windMph": 7,
-          "precipChance": 1,
+          "windMph": 6,
+          "precipChance": 0,
           "summary": "Sunny",
           "hazard": null
         },
         "west": {
-          "score": 70,
+          "score": 90,
           "temperature": 4,
           "windMph": 1,
           "precipChance": 2,
-          "summary": "Patchy Fog",
-          "hazard": "visibility"
+          "summary": "Sunny",
+          "hazard": null
         }
       }
     },
@@ -213,18 +213,18 @@
       "weather": {
         "east": {
           "score": 100,
-          "temperature": 30,
+          "temperature": 32,
           "windMph": 5,
-          "precipChance": 5,
+          "precipChance": 2,
           "summary": "Sunny",
           "hazard": null
         },
         "west": {
           "score": 98,
-          "temperature": 24,
-          "windMph": 4,
-          "precipChance": 9,
-          "summary": "Sunny",
+          "temperature": 25,
+          "windMph": 3,
+          "precipChance": 5,
+          "summary": "Mostly Sunny",
           "hazard": null
         }
       }
@@ -246,21 +246,21 @@
       "score": 36,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Lower",
+      "confidence": "Medium",
       "weather": {
         "east": {
           "score": 94,
-          "temperature": 16,
-          "windMph": 7,
-          "precipChance": 1,
+          "temperature": 14,
+          "windMph": 6,
+          "precipChance": 0,
           "summary": "Sunny",
           "hazard": null
         },
         "west": {
           "score": 90,
-          "temperature": 3,
-          "windMph": 1,
-          "precipChance": 2,
+          "temperature": 2,
+          "windMph": 0,
+          "precipChance": 0,
           "summary": "Mostly Sunny",
           "hazard": null
         }
@@ -268,6 +268,25 @@
     }
   ],
   "spots": [
+    {
+      "id": "harbison-meadow",
+      "name": "Harbison Meadow",
+      "zone": "west",
+      "corridor": "rest",
+      "rank": 94,
+      "place": "Kawuneeche Valley / west side",
+      "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
+      "lat": 40.271,
+      "lon": -105.837,
+      "score": 38,
+      "scoreLabel": "Off peak",
+      "access": {
+        "status": "Outside timed-entry hours",
+        "tone": "open",
+        "detail": "The standard 2026 timed-entry season is not active on this date."
+      },
+      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
+    },
     {
       "id": "moraine-park",
       "name": "Moraine Park",
@@ -326,25 +345,6 @@
       "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
     },
     {
-      "id": "harbison-meadow",
-      "name": "Harbison Meadow",
-      "zone": "west",
-      "corridor": "rest",
-      "rank": 94,
-      "place": "Kawuneeche Valley / west side",
-      "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
-      "lat": 40.271,
-      "lon": -105.837,
-      "score": 37,
-      "scoreLabel": "Off peak",
-      "access": {
-        "status": "Outside timed-entry hours",
-        "tone": "open",
-        "detail": "The standard 2026 timed-entry season is not active on this date."
-      },
-      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
-    },
-    {
       "id": "holzwarth-meadow",
       "name": "Holzwarth Meadow",
       "zone": "west",
@@ -354,7 +354,7 @@
       "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
       "lat": 40.371,
       "lon": -105.853,
-      "score": 36,
+      "score": 37,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -413,7 +413,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 37,
+      "score": 38,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -465,12 +465,12 @@
     {
       "zone": "east",
       "url": "https://api.weather.gov/gridpoints/BOU/44,91/forecast/hourly",
-      "updated": "2026-12-05T06:45:59+00:00"
+      "updated": "2026-12-05T18:45:34+00:00"
     },
     {
       "zone": "west",
       "url": "https://api.weather.gov/gridpoints/BOU/35,89/forecast/hourly",
-      "updated": "2026-12-05T06:45:59+00:00"
+      "updated": "2026-12-05T18:45:34+00:00"
     }
   ],
   "schemaVersion": 1
