@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:15:54.789Z",
+  "generatedAt": "2026-12-16T23:13:04.887Z",
   "localDate": "2026-12-16",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -27,18 +27,18 @@
     "weather": {
       "east": {
         "score": 88,
-        "temperature": 22,
+        "temperature": 21,
         "windMph": 16,
-        "precipChance": 2,
+        "precipChance": 1,
         "summary": "Sunny",
         "hazard": null
       },
       "west": {
         "score": 90,
-        "temperature": 13,
+        "temperature": 12,
         "windMph": 9,
-        "precipChance": 5,
-        "summary": "Mostly Sunny",
+        "precipChance": 3,
+        "summary": "Sunny",
         "hazard": null
       }
     }
@@ -65,18 +65,18 @@
       "weather": {
         "east": {
           "score": 88,
-          "temperature": 22,
+          "temperature": 21,
           "windMph": 16,
-          "precipChance": 2,
+          "precipChance": 1,
           "summary": "Sunny",
           "hazard": null
         },
         "west": {
           "score": 90,
-          "temperature": 13,
+          "temperature": 12,
           "windMph": 9,
-          "precipChance": 5,
-          "summary": "Mostly Sunny",
+          "precipChance": 3,
+          "summary": "Sunny",
           "hazard": null
         }
       }
@@ -98,12 +98,12 @@
       "score": 35,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium-high",
+      "confidence": "High",
       "weather": {
         "east": {
           "score": 88,
           "temperature": 24,
-          "windMph": 15,
+          "windMph": 16,
           "precipChance": 0,
           "summary": "Mostly Sunny",
           "hazard": null
@@ -139,17 +139,17 @@
       "weather": {
         "east": {
           "score": 90,
-          "temperature": 30,
+          "temperature": 29,
           "windMph": 17,
-          "precipChance": 3,
+          "precipChance": 7,
           "summary": "Sunny",
           "hazard": null
         },
         "west": {
           "score": 88,
-          "temperature": 23,
-          "windMph": 16,
-          "precipChance": 4,
+          "temperature": 24,
+          "windMph": 15,
+          "precipChance": 9,
           "summary": "Sunny",
           "hazard": null
         }
@@ -172,7 +172,7 @@
       "score": 35,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium",
+      "confidence": "Medium-high",
       "weather": {
         "east": {
           "score": 88,
@@ -184,10 +184,10 @@
         },
         "west": {
           "score": 90,
-          "temperature": -2,
-          "windMph": 6,
+          "temperature": -1,
+          "windMph": 5,
           "precipChance": 0,
-          "summary": "Sunny",
+          "summary": "Mostly Sunny",
           "hazard": null
         }
       }
@@ -213,15 +213,15 @@
       "weather": {
         "east": {
           "score": 90,
-          "temperature": 35,
-          "windMph": 17,
-          "precipChance": 3,
-          "summary": "Mostly Sunny",
+          "temperature": 36,
+          "windMph": 19,
+          "precipChance": 1,
+          "summary": "Sunny",
           "hazard": null
         },
         "west": {
           "score": 94,
-          "temperature": 27,
+          "temperature": 26,
           "windMph": 9,
           "precipChance": 2,
           "summary": "Mostly Sunny",
@@ -243,24 +243,24 @@
       "arrival": "2026-12-19T12:35:43.000Z",
       "arrivalLabel": "5:35 AM MST",
       "rutSeasonScore": 14,
-      "score": 33,
+      "score": 36,
       "label": "Off peak",
-      "bestZone": "east",
-      "confidence": "Lower",
+      "bestZone": "west",
+      "confidence": "Medium",
       "weather": {
         "east": {
           "score": 82,
           "temperature": 35,
           "windMph": 22,
-          "precipChance": 8,
+          "precipChance": 3,
           "summary": "Mostly Sunny",
           "hazard": null
         },
         "west": {
-          "score": 85,
-          "temperature": 16,
-          "windMph": 10,
-          "precipChance": 14,
+          "score": 94,
+          "temperature": 17,
+          "windMph": 8,
+          "precipChance": 6,
           "summary": "Partly Sunny",
           "hazard": null
         }
@@ -465,12 +465,12 @@
     {
       "zone": "east",
       "url": "https://api.weather.gov/gridpoints/BOU/44,91/forecast/hourly",
-      "updated": "2026-12-16T06:46:02+00:00"
+      "updated": "2026-12-16T18:46:07+00:00"
     },
     {
       "zone": "west",
       "url": "https://api.weather.gov/gridpoints/BOU/35,89/forecast/hourly",
-      "updated": "2026-12-16T06:46:02+00:00"
+      "updated": "2026-12-16T18:46:07+00:00"
     }
   ],
   "schemaVersion": 1
