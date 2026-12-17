@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:24:40.169Z",
+  "generatedAt": "2026-12-17T16:50:58.543Z",
   "localDate": "2026-12-17",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -7,18 +7,18 @@
   "dataNote": "Live NWS hourly forecasts are blended with the NPS rut-season baseline for decision support.",
   "errors": [],
   "primary": {
-    "key": "2026-12-17-dawn",
+    "key": "2026-12-17-dusk",
     "date": "Thu, Dec 17",
     "ymd": "2026-12-17",
-    "period": "Dawn",
-    "start": "2026-12-17T13:04:30.000Z",
-    "end": "2026-12-17T15:34:30.000Z",
-    "anchor": "2026-12-17T14:19:30.000Z",
-    "startLabel": "6:04 AM MST",
-    "endLabel": "8:34 AM MST",
-    "anchorLabel": "7:19 AM MST",
-    "arrival": "2026-12-17T12:34:30.000Z",
-    "arrivalLabel": "5:34 AM MST",
+    "period": "Dusk",
+    "start": "2026-12-17T22:22:35.000Z",
+    "end": "2026-12-18T01:07:35.000Z",
+    "anchor": "2026-12-17T23:37:35.000Z",
+    "startLabel": "3:22 PM MST",
+    "endLabel": "6:07 PM MST",
+    "anchorLabel": "4:37 PM MST",
+    "arrival": "2026-12-17T21:52:35.000Z",
+    "arrivalLabel": "2:52 PM MST",
     "rutSeasonScore": 14,
     "score": 35,
     "label": "Off peak",
@@ -26,61 +26,24 @@
     "confidence": "High",
     "weather": {
       "east": {
-        "score": 88,
-        "temperature": 23,
+        "score": 90,
+        "temperature": 29,
         "windMph": 16,
-        "precipChance": 0,
-        "summary": "Mostly Sunny",
+        "precipChance": 3,
+        "summary": "Sunny",
         "hazard": null
       },
       "west": {
-        "score": 90,
-        "temperature": -6,
-        "windMph": 3,
-        "precipChance": 0,
+        "score": 88,
+        "temperature": 22,
+        "windMph": 16,
+        "precipChance": 5,
         "summary": "Sunny",
         "hazard": null
       }
     }
   },
   "windows": [
-    {
-      "key": "2026-12-17-dawn",
-      "date": "Thu, Dec 17",
-      "ymd": "2026-12-17",
-      "period": "Dawn",
-      "start": "2026-12-17T13:04:30.000Z",
-      "end": "2026-12-17T15:34:30.000Z",
-      "anchor": "2026-12-17T14:19:30.000Z",
-      "startLabel": "6:04 AM MST",
-      "endLabel": "8:34 AM MST",
-      "anchorLabel": "7:19 AM MST",
-      "arrival": "2026-12-17T12:34:30.000Z",
-      "arrivalLabel": "5:34 AM MST",
-      "rutSeasonScore": 14,
-      "score": 35,
-      "label": "Off peak",
-      "bestZone": "east",
-      "confidence": "High",
-      "weather": {
-        "east": {
-          "score": 88,
-          "temperature": 23,
-          "windMph": 16,
-          "precipChance": 0,
-          "summary": "Mostly Sunny",
-          "hazard": null
-        },
-        "west": {
-          "score": 90,
-          "temperature": -6,
-          "windMph": 3,
-          "precipChance": 0,
-          "summary": "Sunny",
-          "hazard": null
-        }
-      }
-    },
     {
       "key": "2026-12-17-dusk",
       "date": "Thu, Dec 17",
@@ -260,6 +223,43 @@
           "score": 97,
           "temperature": 34,
           "windMph": 11,
+          "precipChance": 0,
+          "summary": "Mostly Sunny",
+          "hazard": null
+        }
+      }
+    },
+    {
+      "key": "2026-12-20-dawn",
+      "date": "Sun, Dec 20",
+      "ymd": "2026-12-20",
+      "period": "Dawn",
+      "start": "2026-12-20T13:06:17.000Z",
+      "end": "2026-12-20T15:36:17.000Z",
+      "anchor": "2026-12-20T14:21:17.000Z",
+      "startLabel": "6:06 AM MST",
+      "endLabel": "8:36 AM MST",
+      "anchorLabel": "7:21 AM MST",
+      "arrival": "2026-12-20T12:36:17.000Z",
+      "arrivalLabel": "5:36 AM MST",
+      "rutSeasonScore": 14,
+      "score": 35,
+      "label": "Off peak",
+      "bestZone": "east",
+      "confidence": "Lower",
+      "weather": {
+        "east": {
+          "score": 90,
+          "temperature": 34,
+          "windMph": 16,
+          "precipChance": 0,
+          "summary": "Sunny",
+          "hazard": null
+        },
+        "west": {
+          "score": 94,
+          "temperature": 15,
+          "windMph": 6,
           "precipChance": 0,
           "summary": "Mostly Sunny",
           "hazard": null
