@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:13:04.887Z",
+  "generatedAt": "2026-12-17T03:19:21.262Z",
   "localDate": "2026-12-16",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -7,18 +7,18 @@
   "dataNote": "Live NWS hourly forecasts are blended with the NPS rut-season baseline for decision support.",
   "errors": [],
   "primary": {
-    "key": "2026-12-16-dusk",
-    "date": "Wed, Dec 16",
-    "ymd": "2026-12-16",
-    "period": "Dusk",
-    "start": "2026-12-16T22:22:15.000Z",
-    "end": "2026-12-17T01:07:15.000Z",
-    "anchor": "2026-12-16T23:37:15.000Z",
-    "startLabel": "3:22 PM MST",
-    "endLabel": "6:07 PM MST",
-    "anchorLabel": "4:37 PM MST",
-    "arrival": "2026-12-16T21:52:15.000Z",
-    "arrivalLabel": "2:52 PM MST",
+    "key": "2026-12-17-dawn",
+    "date": "Thu, Dec 17",
+    "ymd": "2026-12-17",
+    "period": "Dawn",
+    "start": "2026-12-17T13:04:30.000Z",
+    "end": "2026-12-17T15:34:30.000Z",
+    "anchor": "2026-12-17T14:19:30.000Z",
+    "startLabel": "6:04 AM MST",
+    "endLabel": "8:34 AM MST",
+    "anchorLabel": "7:19 AM MST",
+    "arrival": "2026-12-17T12:34:30.000Z",
+    "arrivalLabel": "5:34 AM MST",
     "rutSeasonScore": 14,
     "score": 35,
     "label": "Off peak",
@@ -27,60 +27,23 @@
     "weather": {
       "east": {
         "score": 88,
-        "temperature": 21,
+        "temperature": 24,
         "windMph": 16,
-        "precipChance": 1,
-        "summary": "Sunny",
+        "precipChance": 0,
+        "summary": "Mostly Sunny",
         "hazard": null
       },
       "west": {
         "score": 90,
-        "temperature": 12,
-        "windMph": 9,
-        "precipChance": 3,
+        "temperature": 2,
+        "windMph": 3,
+        "precipChance": 0,
         "summary": "Sunny",
         "hazard": null
       }
     }
   },
   "windows": [
-    {
-      "key": "2026-12-16-dusk",
-      "date": "Wed, Dec 16",
-      "ymd": "2026-12-16",
-      "period": "Dusk",
-      "start": "2026-12-16T22:22:15.000Z",
-      "end": "2026-12-17T01:07:15.000Z",
-      "anchor": "2026-12-16T23:37:15.000Z",
-      "startLabel": "3:22 PM MST",
-      "endLabel": "6:07 PM MST",
-      "anchorLabel": "4:37 PM MST",
-      "arrival": "2026-12-16T21:52:15.000Z",
-      "arrivalLabel": "2:52 PM MST",
-      "rutSeasonScore": 14,
-      "score": 35,
-      "label": "Off peak",
-      "bestZone": "east",
-      "confidence": "High",
-      "weather": {
-        "east": {
-          "score": 88,
-          "temperature": 21,
-          "windMph": 16,
-          "precipChance": 1,
-          "summary": "Sunny",
-          "hazard": null
-        },
-        "west": {
-          "score": 90,
-          "temperature": 12,
-          "windMph": 9,
-          "precipChance": 3,
-          "summary": "Sunny",
-          "hazard": null
-        }
-      }
-    },
     {
       "key": "2026-12-17-dawn",
       "date": "Thu, Dec 17",
@@ -262,6 +225,43 @@
           "windMph": 8,
           "precipChance": 6,
           "summary": "Partly Sunny",
+          "hazard": null
+        }
+      }
+    },
+    {
+      "key": "2026-12-19-dusk",
+      "date": "Sat, Dec 19",
+      "ymd": "2026-12-19",
+      "period": "Dusk",
+      "start": "2026-12-19T22:23:21.000Z",
+      "end": "2026-12-20T01:08:21.000Z",
+      "anchor": "2026-12-19T23:38:21.000Z",
+      "startLabel": "3:23 PM MST",
+      "endLabel": "6:08 PM MST",
+      "anchorLabel": "4:38 PM MST",
+      "arrival": "2026-12-19T21:53:21.000Z",
+      "arrivalLabel": "2:53 PM MST",
+      "rutSeasonScore": 14,
+      "score": 37,
+      "label": "Off peak",
+      "bestZone": "west",
+      "confidence": "Lower",
+      "weather": {
+        "east": {
+          "score": 82,
+          "temperature": 41,
+          "windMph": 23,
+          "precipChance": 1,
+          "summary": "Mostly Sunny",
+          "hazard": null
+        },
+        "west": {
+          "score": 97,
+          "temperature": 33,
+          "windMph": 12,
+          "precipChance": 2,
+          "summary": "Mostly Sunny",
           "hazard": null
         }
       }
