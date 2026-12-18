@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:04:27.401Z",
+  "generatedAt": "2026-12-18T00:40:16.867Z",
   "localDate": "2026-12-17",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -26,16 +26,16 @@
     "confidence": "High",
     "weather": {
       "east": {
-        "score": 90,
-        "temperature": 29,
-        "windMph": 16,
-        "precipChance": 8,
-        "summary": "Sunny",
+        "score": 88,
+        "temperature": 25,
+        "windMph": 15,
+        "precipChance": 6,
+        "summary": "Mostly Sunny",
         "hazard": null
       },
       "west": {
-        "score": 83,
-        "temperature": 23,
+        "score": 79,
+        "temperature": 17,
         "windMph": 15,
         "precipChance": 12,
         "summary": "Mostly Sunny",
@@ -64,16 +64,16 @@
       "confidence": "High",
       "weather": {
         "east": {
-          "score": 90,
-          "temperature": 29,
-          "windMph": 16,
-          "precipChance": 8,
-          "summary": "Sunny",
+          "score": 88,
+          "temperature": 25,
+          "windMph": 15,
+          "precipChance": 6,
+          "summary": "Mostly Sunny",
           "hazard": null
         },
         "west": {
-          "score": 83,
-          "temperature": 23,
+          "score": 79,
+          "temperature": 17,
           "windMph": 15,
           "precipChance": 12,
           "summary": "Mostly Sunny",
@@ -335,7 +335,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 38,
+      "score": 37,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -354,7 +354,7 @@
       "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
       "lat": 40.371,
       "lon": -105.853,
-      "score": 37,
+      "score": 36,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -413,7 +413,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 38,
+      "score": 37,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
