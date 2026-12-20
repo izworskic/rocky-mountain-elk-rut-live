@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:13:38.376Z",
+  "generatedAt": "2026-12-20T22:33:37.064Z",
   "localDate": "2026-12-20",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -465,12 +465,12 @@
     {
       "zone": "east",
       "url": "https://api.weather.gov/gridpoints/BOU/44,91/forecast/hourly",
-      "updated": "2026-12-20T18:45:54+00:00"
+      "updated": "2026-12-20T21:25:50+00:00"
     },
     {
       "zone": "west",
       "url": "https://api.weather.gov/gridpoints/BOU/35,89/forecast/hourly",
-      "updated": "2026-12-20T18:45:54+00:00"
+      "updated": "2026-12-20T21:25:50+00:00"
     }
   ],
   "schemaVersion": 1
