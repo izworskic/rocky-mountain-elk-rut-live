@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T02:14:27.775Z",
-  "localDate": "2026-12-19",
+  "generatedAt": "2026-12-20T08:25:55.696Z",
+  "localDate": "2026-12-20",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
   "mode": "live",
@@ -28,7 +28,7 @@
       "east": {
         "score": 82,
         "temperature": 36,
-        "windMph": 24,
+        "windMph": 21,
         "precipChance": 0,
         "summary": "Sunny",
         "hazard": null
@@ -36,7 +36,7 @@
       "west": {
         "score": 94,
         "temperature": 18,
-        "windMph": 6,
+        "windMph": 7,
         "precipChance": 0,
         "summary": "Sunny",
         "hazard": null
@@ -66,7 +66,7 @@
         "east": {
           "score": 82,
           "temperature": 36,
-          "windMph": 24,
+          "windMph": 21,
           "precipChance": 0,
           "summary": "Sunny",
           "hazard": null
@@ -74,7 +74,7 @@
         "west": {
           "score": 94,
           "temperature": 18,
-          "windMph": 6,
+          "windMph": 7,
           "precipChance": 0,
           "summary": "Sunny",
           "hazard": null
@@ -95,23 +95,23 @@
       "arrival": "2026-12-20T21:53:48.000Z",
       "arrivalLabel": "2:53 PM MST",
       "rutSeasonScore": 14,
-      "score": 37,
+      "score": 35,
       "label": "Off peak",
-      "bestZone": "west",
-      "confidence": "Medium-high",
+      "bestZone": "east",
+      "confidence": "High",
       "weather": {
         "east": {
-          "score": 82,
-          "temperature": 44,
-          "windMph": 21,
+          "score": 90,
+          "temperature": 45,
+          "windMph": 16,
           "precipChance": 0,
           "summary": "Sunny",
           "hazard": null
         },
         "west": {
           "score": 97,
-          "temperature": 38,
-          "windMph": 12,
+          "temperature": 39,
+          "windMph": 10,
           "precipChance": 0,
           "summary": "Sunny",
           "hazard": null
@@ -132,25 +132,25 @@
       "arrival": "2026-12-21T12:36:49.000Z",
       "arrivalLabel": "5:36 AM MST",
       "rutSeasonScore": 14,
-      "score": 35,
+      "score": 36,
       "label": "Off peak",
       "bestZone": "west",
       "confidence": "Medium-high",
       "weather": {
         "east": {
-          "score": 75,
+          "score": 82,
           "temperature": 40,
-          "windMph": 35,
+          "windMph": 28,
           "precipChance": 0,
-          "summary": "Mostly Sunny",
+          "summary": "Sunny",
           "hazard": null
         },
         "west": {
-          "score": 88,
+          "score": 94,
           "temperature": 25,
-          "windMph": 15,
+          "windMph": 14,
           "precipChance": 0,
-          "summary": "Partly Sunny",
+          "summary": "Mostly Sunny",
           "hazard": null
         }
       }
@@ -172,22 +172,22 @@
       "score": 30,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium",
+      "confidence": "Medium-high",
       "weather": {
         "east": {
           "score": 70,
-          "temperature": 37,
-          "windMph": 24,
-          "precipChance": 49,
-          "summary": "Sunny",
+          "temperature": 39,
+          "windMph": 20,
+          "precipChance": 40,
+          "summary": "Mostly Sunny",
           "hazard": null
         },
         "west": {
-          "score": 63,
-          "temperature": 33,
-          "windMph": 23,
-          "precipChance": 55,
-          "summary": "Mostly Sunny",
+          "score": 78,
+          "temperature": 34,
+          "windMph": 20,
+          "precipChance": 50,
+          "summary": "Mostly Cloudy",
           "hazard": null
         }
       }
@@ -206,25 +206,25 @@
       "arrival": "2026-12-22T12:37:19.000Z",
       "arrivalLabel": "5:37 AM MST",
       "rutSeasonScore": 14,
-      "score": 29,
+      "score": 31,
       "label": "Off peak",
       "bestZone": "east",
       "confidence": "Medium",
       "weather": {
         "east": {
-          "score": 68,
-          "temperature": 16,
-          "windMph": 8,
-          "precipChance": 71,
+          "score": 75,
+          "temperature": 19,
+          "windMph": 3,
+          "precipChance": 56,
           "summary": "Light Snow Likely",
           "hazard": null
         },
         "west": {
-          "score": 64,
-          "temperature": 0,
-          "windMph": 6,
-          "precipChance": 73,
-          "summary": "Light Snow Likely",
+          "score": 70,
+          "temperature": 3,
+          "windMph": 4,
+          "precipChance": 53,
+          "summary": "Chance Light Snow",
           "hazard": null
         }
       }
@@ -243,25 +243,25 @@
       "arrival": "2026-12-22T21:54:47.000Z",
       "arrivalLabel": "2:54 PM MST",
       "rutSeasonScore": 14,
-      "score": 30,
+      "score": 33,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Lower",
+      "confidence": "Medium",
       "weather": {
         "east": {
-          "score": 71,
+          "score": 82,
           "temperature": 16,
-          "windMph": 9,
-          "precipChance": 58,
-          "summary": "Light Snow Likely",
+          "windMph": 6,
+          "precipChance": 31,
+          "summary": "Chance Light Snow",
           "hazard": null
         },
         "west": {
-          "score": 67,
+          "score": 78,
           "temperature": 9,
-          "windMph": 10,
-          "precipChance": 60,
-          "summary": "Light Snow Likely",
+          "windMph": 8,
+          "precipChance": 35,
+          "summary": "Chance Light Snow",
           "hazard": null
         }
       }
@@ -465,12 +465,12 @@
     {
       "zone": "east",
       "url": "https://api.weather.gov/gridpoints/BOU/44,91/forecast/hourly",
-      "updated": "2026-12-19T18:45:26+00:00"
+      "updated": "2026-12-20T06:45:54+00:00"
     },
     {
       "zone": "west",
       "url": "https://api.weather.gov/gridpoints/BOU/35,89/forecast/hourly",
-      "updated": "2026-12-19T18:45:26+00:00"
+      "updated": "2026-12-20T06:45:54+00:00"
     }
   ],
   "schemaVersion": 1
