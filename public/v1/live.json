@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T06:57:59.995Z",
-  "localDate": "2026-12-21",
+  "generatedAt": "2026-12-22T14:54:37.140Z",
+  "localDate": "2026-12-22",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
   "mode": "live",
@@ -20,16 +20,16 @@
     "arrival": "2026-12-22T12:37:19.000Z",
     "arrivalLabel": "5:37 AM MST",
     "rutSeasonScore": 14,
-    "score": 31,
+    "score": 32,
     "label": "Off peak",
     "bestZone": "east",
     "confidence": "High",
     "weather": {
       "east": {
-        "score": 75,
+        "score": 78,
         "temperature": 20,
         "windMph": 3,
-        "precipChance": 63,
+        "precipChance": 60,
         "summary": "Light Snow Likely",
         "hazard": null
       },
@@ -37,7 +37,7 @@
         "score": 70,
         "temperature": 4,
         "windMph": 3,
-        "precipChance": 63,
+        "precipChance": 61,
         "summary": "Light Snow Likely",
         "hazard": null
       }
@@ -58,16 +58,16 @@
       "arrival": "2026-12-22T12:37:19.000Z",
       "arrivalLabel": "5:37 AM MST",
       "rutSeasonScore": 14,
-      "score": 31,
+      "score": 32,
       "label": "Off peak",
       "bestZone": "east",
       "confidence": "High",
       "weather": {
         "east": {
-          "score": 75,
+          "score": 78,
           "temperature": 20,
           "windMph": 3,
-          "precipChance": 63,
+          "precipChance": 60,
           "summary": "Light Snow Likely",
           "hazard": null
         },
@@ -75,7 +75,7 @@
           "score": 70,
           "temperature": 4,
           "windMph": 3,
-          "precipChance": 63,
+          "precipChance": 61,
           "summary": "Light Snow Likely",
           "hazard": null
         }
@@ -297,7 +297,7 @@
       "note": "Wide meadow views with easy roadside observation. A strong alternative when Bear Lake Road access is inconvenient.",
       "lat": 40.406,
       "lon": -105.628,
-      "score": 36,
+      "score": 37,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -316,7 +316,7 @@
       "note": "Open meadow-edge habitat close to Estes Park, useful for an evening or dawn stop without entering Bear Lake Road.",
       "lat": 40.365,
       "lon": -105.577,
-      "score": 36,
+      "score": 37,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -394,7 +394,7 @@
       "note": "Wide meadow views with easy roadside observation. A strong alternative when Bear Lake Road access is inconvenient.",
       "lat": 40.406,
       "lon": -105.628,
-      "score": 36,
+      "score": 37,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -465,12 +465,12 @@
     {
       "zone": "east",
       "url": "https://api.weather.gov/gridpoints/BOU/44,91/forecast/hourly",
-      "updated": "2026-12-22T06:45:55+00:00"
+      "updated": "2026-12-22T11:45:55+00:00"
     },
     {
       "zone": "west",
       "url": "https://api.weather.gov/gridpoints/BOU/35,89/forecast/hourly",
-      "updated": "2026-12-22T06:45:55+00:00"
+      "updated": "2026-12-22T11:45:55+00:00"
     }
   ],
   "schemaVersion": 1
