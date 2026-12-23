@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:22:07.292Z",
+  "generatedAt": "2026-12-23T15:06:36.236Z",
   "localDate": "2026-12-23",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -27,17 +27,17 @@
     "weather": {
       "east": {
         "score": 85,
-        "temperature": 5,
+        "temperature": 7,
         "windMph": 6,
-        "precipChance": 11,
-        "summary": "Mostly Sunny",
+        "precipChance": 13,
+        "summary": "Partly Sunny",
         "hazard": null
       },
       "west": {
         "score": 78,
-        "temperature": -5,
+        "temperature": -4,
         "windMph": 4,
-        "precipChance": 31,
+        "precipChance": 36,
         "summary": "Chance Snow Showers",
         "hazard": null
       }
@@ -65,17 +65,17 @@
       "weather": {
         "east": {
           "score": 85,
-          "temperature": 5,
+          "temperature": 7,
           "windMph": 6,
-          "precipChance": 11,
-          "summary": "Mostly Sunny",
+          "precipChance": 13,
+          "summary": "Partly Sunny",
           "hazard": null
         },
         "west": {
           "score": 78,
-          "temperature": -5,
+          "temperature": -4,
           "windMph": 4,
-          "precipChance": 31,
+          "precipChance": 36,
           "summary": "Chance Snow Showers",
           "hazard": null
         }
@@ -95,13 +95,13 @@
       "arrival": "2026-12-23T21:55:19.000Z",
       "arrivalLabel": "2:55 PM MST",
       "rutSeasonScore": 14,
-      "score": 31,
+      "score": 33,
       "label": "Off peak",
       "bestZone": "east",
       "confidence": "High",
       "weather": {
         "east": {
-          "score": 75,
+          "score": 81,
           "temperature": 7,
           "windMph": 14,
           "precipChance": 25,
@@ -110,8 +110,8 @@
         },
         "west": {
           "score": 74,
-          "temperature": 2,
-          "windMph": 13,
+          "temperature": 1,
+          "windMph": 14,
           "precipChance": 45,
           "summary": "Snow Showers Likely",
           "hazard": null
@@ -465,12 +465,12 @@
     {
       "zone": "east",
       "url": "https://api.weather.gov/gridpoints/BOU/44,91/forecast/hourly",
-      "updated": "2026-12-23T06:45:52+00:00"
+      "updated": "2026-12-23T10:05:58+00:00"
     },
     {
       "zone": "west",
       "url": "https://api.weather.gov/gridpoints/BOU/35,89/forecast/hourly",
-      "updated": "2026-12-23T06:45:52+00:00"
+      "updated": "2026-12-23T10:05:58+00:00"
     }
   ],
   "schemaVersion": 1
