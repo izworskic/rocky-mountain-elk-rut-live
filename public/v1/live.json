@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:45:29.112Z",
+  "generatedAt": "2026-12-23T01:12:29.469Z",
   "localDate": "2026-12-22",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -27,17 +27,17 @@
     "weather": {
       "east": {
         "score": 82,
-        "temperature": 19,
-        "windMph": 6,
-        "precipChance": 34,
+        "temperature": 17,
+        "windMph": 5,
+        "precipChance": 33,
         "summary": "Chance Light Snow",
         "hazard": null
       },
       "west": {
-        "score": 89,
-        "temperature": 13,
+        "score": 85,
+        "temperature": 8,
         "windMph": 6,
-        "precipChance": 29,
+        "precipChance": 27,
         "summary": "Chance Light Snow",
         "hazard": null
       }
@@ -65,17 +65,17 @@
       "weather": {
         "east": {
           "score": 82,
-          "temperature": 19,
-          "windMph": 6,
-          "precipChance": 34,
+          "temperature": 17,
+          "windMph": 5,
+          "precipChance": 33,
           "summary": "Chance Light Snow",
           "hazard": null
         },
         "west": {
-          "score": 89,
-          "temperature": 13,
+          "score": 85,
+          "temperature": 8,
           "windMph": 6,
-          "precipChance": 29,
+          "precipChance": 27,
           "summary": "Chance Light Snow",
           "hazard": null
         }
@@ -278,25 +278,6 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 40,
-      "scoreLabel": "Off peak",
-      "access": {
-        "status": "Outside timed-entry hours",
-        "tone": "open",
-        "detail": "The standard 2026 timed-entry season is not active on this date."
-      },
-      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
-    },
-    {
-      "id": "holzwarth-meadow",
-      "name": "Holzwarth Meadow",
-      "zone": "west",
-      "corridor": "rest",
-      "rank": 88,
-      "place": "Upper Kawuneeche Valley",
-      "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
-      "lat": 40.371,
-      "lon": -105.853,
       "score": 39,
       "scoreLabel": "Off peak",
       "access": {
@@ -362,6 +343,25 @@
         "detail": "The standard 2026 timed-entry season is not active on this date."
       },
       "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
+    },
+    {
+      "id": "holzwarth-meadow",
+      "name": "Holzwarth Meadow",
+      "zone": "west",
+      "corridor": "rest",
+      "rank": 88,
+      "place": "Upper Kawuneeche Valley",
+      "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
+      "lat": 40.371,
+      "lon": -105.853,
+      "score": 38,
+      "scoreLabel": "Off peak",
+      "access": {
+        "status": "Outside timed-entry hours",
+        "tone": "open",
+        "detail": "The standard 2026 timed-entry season is not active on this date."
+      },
+      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
     }
   ],
   "recommendations": {
@@ -413,7 +413,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 40,
+      "score": 39,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
