@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:44:25.463Z",
+  "generatedAt": "2026-12-24T00:56:33.906Z",
   "localDate": "2026-12-23",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -27,18 +27,18 @@
     "weather": {
       "east": {
         "score": 67,
-        "temperature": 6,
+        "temperature": 5,
         "windMph": 21,
-        "precipChance": 26,
-        "summary": "Chance Light Snow",
+        "precipChance": 16,
+        "summary": "Slight Chance Light Snow",
         "hazard": null
       },
       "west": {
-        "score": 68,
-        "temperature": 3,
+        "score": 75,
+        "temperature": 0,
         "windMph": 16,
-        "precipChance": 45,
-        "summary": "Light Snow Likely",
+        "precipChance": 29,
+        "summary": "Chance Light Snow",
         "hazard": null
       }
     }
@@ -65,18 +65,18 @@
       "weather": {
         "east": {
           "score": 67,
-          "temperature": 6,
+          "temperature": 5,
           "windMph": 21,
-          "precipChance": 26,
-          "summary": "Chance Light Snow",
+          "precipChance": 16,
+          "summary": "Slight Chance Light Snow",
           "hazard": null
         },
         "west": {
-          "score": 68,
-          "temperature": 3,
+          "score": 75,
+          "temperature": 0,
           "windMph": 16,
-          "precipChance": 45,
-          "summary": "Light Snow Likely",
+          "precipChance": 29,
+          "summary": "Chance Light Snow",
           "hazard": null
         }
       }
@@ -269,6 +269,44 @@
   ],
   "spots": [
     {
+      "id": "harbison-meadow",
+      "name": "Harbison Meadow",
+      "zone": "west",
+      "corridor": "rest",
+      "rank": 94,
+      "place": "Kawuneeche Valley / west side",
+      "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
+      "lat": 40.271,
+      "lon": -105.837,
+      "score": 36,
+      "scoreLabel": "Off peak",
+      "access": {
+        "status": "Outside timed-entry hours",
+        "tone": "open",
+        "detail": "The standard 2026 timed-entry season is not active on this date."
+      },
+      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
+    },
+    {
+      "id": "holzwarth-meadow",
+      "name": "Holzwarth Meadow",
+      "zone": "west",
+      "corridor": "rest",
+      "rank": 88,
+      "place": "Upper Kawuneeche Valley",
+      "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
+      "lat": 40.371,
+      "lon": -105.853,
+      "score": 36,
+      "scoreLabel": "Off peak",
+      "access": {
+        "status": "Outside timed-entry hours",
+        "tone": "open",
+        "detail": "The standard 2026 timed-entry season is not active on this date."
+      },
+      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
+    },
+    {
       "id": "moraine-park",
       "name": "Moraine Park",
       "zone": "east",
@@ -316,44 +354,6 @@
       "note": "Open meadow-edge habitat close to Estes Park, useful for an evening or dawn stop without entering Bear Lake Road.",
       "lat": 40.365,
       "lon": -105.577,
-      "score": 34,
-      "scoreLabel": "Off peak",
-      "access": {
-        "status": "Outside timed-entry hours",
-        "tone": "open",
-        "detail": "The standard 2026 timed-entry season is not active on this date."
-      },
-      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
-    },
-    {
-      "id": "harbison-meadow",
-      "name": "Harbison Meadow",
-      "zone": "west",
-      "corridor": "rest",
-      "rank": 94,
-      "place": "Kawuneeche Valley / west side",
-      "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
-      "lat": 40.271,
-      "lon": -105.837,
-      "score": 34,
-      "scoreLabel": "Off peak",
-      "access": {
-        "status": "Outside timed-entry hours",
-        "tone": "open",
-        "detail": "The standard 2026 timed-entry season is not active on this date."
-      },
-      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
-    },
-    {
-      "id": "holzwarth-meadow",
-      "name": "Holzwarth Meadow",
-      "zone": "west",
-      "corridor": "rest",
-      "rank": 88,
-      "place": "Upper Kawuneeche Valley",
-      "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
-      "lat": 40.371,
-      "lon": -105.853,
       "score": 34,
       "scoreLabel": "Off peak",
       "access": {
@@ -413,7 +413,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 34,
+      "score": 36,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
