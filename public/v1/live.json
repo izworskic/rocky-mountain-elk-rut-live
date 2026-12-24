@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:17:56.501Z",
+  "generatedAt": "2026-12-24T15:01:36.664Z",
   "localDate": "2026-12-24",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -20,23 +20,23 @@
     "arrival": "2026-12-24T12:38:14.000Z",
     "arrivalLabel": "5:38 AM MST",
     "rutSeasonScore": 14,
-    "score": 33,
+    "score": 29,
     "label": "Off peak",
-    "bestZone": "west",
+    "bestZone": "east",
     "confidence": "High",
     "weather": {
       "east": {
-        "score": 64,
-        "temperature": 12,
-        "windMph": 32,
+        "score": 69,
+        "temperature": 18,
+        "windMph": 29,
         "precipChance": 6,
         "summary": "Mostly Sunny",
         "hazard": null
       },
       "west": {
-        "score": 81,
-        "temperature": -3,
-        "windMph": 8,
+        "score": 75,
+        "temperature": 2,
+        "windMph": 18,
         "precipChance": 15,
         "summary": "Slight Chance Snow Showers",
         "hazard": null
@@ -58,23 +58,23 @@
       "arrival": "2026-12-24T12:38:14.000Z",
       "arrivalLabel": "5:38 AM MST",
       "rutSeasonScore": 14,
-      "score": 33,
+      "score": 29,
       "label": "Off peak",
-      "bestZone": "west",
+      "bestZone": "east",
       "confidence": "High",
       "weather": {
         "east": {
-          "score": 64,
-          "temperature": 12,
-          "windMph": 32,
+          "score": 69,
+          "temperature": 18,
+          "windMph": 29,
           "precipChance": 6,
           "summary": "Mostly Sunny",
           "hazard": null
         },
         "west": {
-          "score": 81,
-          "temperature": -3,
-          "windMph": 8,
+          "score": 75,
+          "temperature": 2,
+          "windMph": 18,
           "precipChance": 15,
           "summary": "Slight Chance Snow Showers",
           "hazard": null
@@ -95,23 +95,23 @@
       "arrival": "2026-12-24T21:55:54.000Z",
       "arrivalLabel": "2:55 PM MST",
       "rutSeasonScore": 14,
-      "score": 35,
+      "score": 32,
       "label": "Off peak",
-      "bestZone": "west",
+      "bestZone": "east",
       "confidence": "High",
       "weather": {
         "east": {
-          "score": 72,
-          "temperature": 26,
-          "windMph": 29,
+          "score": 79,
+          "temperature": 27,
+          "windMph": 27,
           "precipChance": 1,
           "summary": "Sunny",
           "hazard": null
         },
         "west": {
-          "score": 90,
-          "temperature": 17,
-          "windMph": 12,
+          "score": 84,
+          "temperature": 18,
+          "windMph": 16,
           "precipChance": 5,
           "summary": "Mostly Sunny",
           "hazard": null
@@ -140,7 +140,7 @@
         "east": {
           "score": 88,
           "temperature": 27,
-          "windMph": 17,
+          "windMph": 15,
           "precipChance": 0,
           "summary": "Partly Sunny",
           "hazard": null
@@ -148,7 +148,7 @@
         "west": {
           "score": 90,
           "temperature": 8,
-          "windMph": 5,
+          "windMph": 7,
           "precipChance": 0,
           "summary": "Sunny",
           "hazard": null
@@ -177,7 +177,7 @@
         "east": {
           "score": 97,
           "temperature": 32,
-          "windMph": 11,
+          "windMph": 10,
           "precipChance": 9,
           "summary": "Mostly Sunny",
           "hazard": null
@@ -185,7 +185,7 @@
         "west": {
           "score": 93,
           "temperature": 27,
-          "windMph": 7,
+          "windMph": 6,
           "precipChance": 13,
           "summary": "Partly Sunny",
           "hazard": null
@@ -278,7 +278,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 38,
+      "score": 36,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -297,7 +297,7 @@
       "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
       "lat": 40.371,
       "lon": -105.853,
-      "score": 37,
+      "score": 36,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -316,7 +316,7 @@
       "note": "The classic broad-meadow rut view. Strong sightlines and one of the park's best-known elk gathering areas.",
       "lat": 40.356,
       "lon": -105.604,
-      "score": 34,
+      "score": 35,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -335,7 +335,7 @@
       "note": "Wide meadow views with easy roadside observation. A strong alternative when Bear Lake Road access is inconvenient.",
       "lat": 40.406,
       "lon": -105.628,
-      "score": 33,
+      "score": 34,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -354,7 +354,7 @@
       "note": "Open meadow-edge habitat close to Estes Park, useful for an evening or dawn stop without entering Bear Lake Road.",
       "lat": 40.365,
       "lon": -105.577,
-      "score": 33,
+      "score": 34,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -375,7 +375,7 @@
       "note": "The classic broad-meadow rut view. Strong sightlines and one of the park's best-known elk gathering areas.",
       "lat": 40.356,
       "lon": -105.604,
-      "score": 34,
+      "score": 35,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -394,7 +394,7 @@
       "note": "Wide meadow views with easy roadside observation. A strong alternative when Bear Lake Road access is inconvenient.",
       "lat": 40.406,
       "lon": -105.628,
-      "score": 33,
+      "score": 34,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -413,7 +413,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 38,
+      "score": 36,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -465,12 +465,12 @@
     {
       "zone": "east",
       "url": "https://api.weather.gov/gridpoints/BOU/44,91/forecast/hourly",
-      "updated": "2026-12-24T06:45:52+00:00"
+      "updated": "2026-12-24T10:26:00+00:00"
     },
     {
       "zone": "west",
       "url": "https://api.weather.gov/gridpoints/BOU/35,89/forecast/hourly",
-      "updated": "2026-12-24T06:45:52+00:00"
+      "updated": "2026-12-24T10:26:00+00:00"
     }
   ],
   "schemaVersion": 1
