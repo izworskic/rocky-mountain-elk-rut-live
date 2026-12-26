@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:54:17.871Z",
+  "generatedAt": "2026-12-26T22:40:21.180Z",
   "localDate": "2026-12-26",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -98,7 +98,7 @@
       "score": 35,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium-high",
+      "confidence": "High",
       "weather": {
         "east": {
           "score": 88,
@@ -172,7 +172,7 @@
       "score": 36,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Medium",
+      "confidence": "Medium-high",
       "weather": {
         "east": {
           "score": 94,
@@ -246,7 +246,7 @@
       "score": 38,
       "label": "Off peak",
       "bestZone": "east",
-      "confidence": "Lower",
+      "confidence": "Medium",
       "weather": {
         "east": {
           "score": 100,
