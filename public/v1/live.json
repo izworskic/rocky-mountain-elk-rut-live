@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:38:29.623Z",
+  "generatedAt": "2026-12-27T15:42:20.126Z",
   "localDate": "2026-12-27",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -27,18 +27,18 @@
     "weather": {
       "east": {
         "score": 90,
-        "temperature": 32,
-        "windMph": 14,
-        "precipChance": 5,
+        "temperature": 33,
+        "windMph": 15,
+        "precipChance": 9,
         "summary": "Sunny",
         "hazard": null
       },
       "west": {
-        "score": 90,
-        "temperature": 10,
+        "score": 89,
+        "temperature": 12,
         "windMph": 6,
-        "precipChance": 9,
-        "summary": "Mostly Sunny",
+        "precipChance": 16,
+        "summary": "Slight Chance Light Snow",
         "hazard": null
       }
     }
@@ -65,18 +65,18 @@
       "weather": {
         "east": {
           "score": 90,
-          "temperature": 32,
-          "windMph": 14,
-          "precipChance": 5,
+          "temperature": 33,
+          "windMph": 15,
+          "precipChance": 9,
           "summary": "Sunny",
           "hazard": null
         },
         "west": {
-          "score": 90,
-          "temperature": 10,
+          "score": 89,
+          "temperature": 12,
           "windMph": 6,
-          "precipChance": 9,
-          "summary": "Mostly Sunny",
+          "precipChance": 16,
+          "summary": "Slight Chance Light Snow",
           "hazard": null
         }
       }
