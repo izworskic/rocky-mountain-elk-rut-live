@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:31:42.725Z",
+  "generatedAt": "2026-12-30T18:06:45.562Z",
   "localDate": "2026-12-30",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -7,80 +7,43 @@
   "dataNote": "Live NWS hourly forecasts are blended with the NPS rut-season baseline for decision support.",
   "errors": [],
   "primary": {
-    "key": "2026-12-30-dawn",
+    "key": "2026-12-30-dusk",
     "date": "Wed, Dec 30",
     "ymd": "2026-12-30",
-    "period": "Dawn",
-    "start": "2026-12-30T13:10:06.000Z",
-    "end": "2026-12-30T15:40:06.000Z",
-    "anchor": "2026-12-30T14:25:06.000Z",
-    "startLabel": "6:10 AM MST",
-    "endLabel": "8:40 AM MST",
-    "anchorLabel": "7:25 AM MST",
-    "arrival": "2026-12-30T12:40:06.000Z",
-    "arrivalLabel": "5:40 AM MST",
+    "period": "Dusk",
+    "start": "2026-12-30T22:30:00.000Z",
+    "end": "2026-12-31T01:15:00.000Z",
+    "anchor": "2026-12-30T23:45:00.000Z",
+    "startLabel": "3:30 PM MST",
+    "endLabel": "6:15 PM MST",
+    "anchorLabel": "4:45 PM MST",
+    "arrival": "2026-12-30T22:00:00.000Z",
+    "arrivalLabel": "3:00 PM MST",
     "rutSeasonScore": 14,
-    "score": 37,
+    "score": 38,
     "label": "Off peak",
-    "bestZone": "east",
+    "bestZone": "west",
     "confidence": "High",
     "weather": {
       "east": {
-        "score": 97,
-        "temperature": 29,
-        "windMph": 9,
-        "precipChance": 1,
-        "summary": "Partly Sunny",
+        "score": 90,
+        "temperature": 38,
+        "windMph": 18,
+        "precipChance": 2,
+        "summary": "Mostly Sunny",
         "hazard": null
       },
       "west": {
-        "score": 90,
-        "temperature": 12,
-        "windMph": 2,
-        "precipChance": 6,
+        "score": 100,
+        "temperature": 30,
+        "windMph": 5,
+        "precipChance": 4,
         "summary": "Partly Sunny",
         "hazard": null
       }
     }
   },
   "windows": [
-    {
-      "key": "2026-12-30-dawn",
-      "date": "Wed, Dec 30",
-      "ymd": "2026-12-30",
-      "period": "Dawn",
-      "start": "2026-12-30T13:10:06.000Z",
-      "end": "2026-12-30T15:40:06.000Z",
-      "anchor": "2026-12-30T14:25:06.000Z",
-      "startLabel": "6:10 AM MST",
-      "endLabel": "8:40 AM MST",
-      "anchorLabel": "7:25 AM MST",
-      "arrival": "2026-12-30T12:40:06.000Z",
-      "arrivalLabel": "5:40 AM MST",
-      "rutSeasonScore": 14,
-      "score": 37,
-      "label": "Off peak",
-      "bestZone": "east",
-      "confidence": "High",
-      "weather": {
-        "east": {
-          "score": 97,
-          "temperature": 29,
-          "windMph": 9,
-          "precipChance": 1,
-          "summary": "Partly Sunny",
-          "hazard": null
-        },
-        "west": {
-          "score": 90,
-          "temperature": 12,
-          "windMph": 2,
-          "precipChance": 6,
-          "summary": "Partly Sunny",
-          "hazard": null
-        }
-      }
-    },
     {
       "key": "2026-12-30-dusk",
       "date": "Wed, Dec 30",
@@ -265,66 +228,46 @@
           "hazard": null
         }
       }
+    },
+    {
+      "key": "2027-01-02-dawn",
+      "date": "Sat, Jan 2",
+      "ymd": "2027-01-02",
+      "period": "Dawn",
+      "start": "2027-01-02T13:10:39.000Z",
+      "end": "2027-01-02T15:40:39.000Z",
+      "anchor": "2027-01-02T14:25:39.000Z",
+      "startLabel": "6:10 AM MST",
+      "endLabel": "8:40 AM MST",
+      "anchorLabel": "7:25 AM MST",
+      "arrival": "2027-01-02T12:40:39.000Z",
+      "arrivalLabel": "5:40 AM MST",
+      "rutSeasonScore": 14,
+      "score": 38,
+      "label": "Off peak",
+      "bestZone": "east",
+      "confidence": "Lower",
+      "weather": {
+        "east": {
+          "score": 100,
+          "temperature": 35,
+          "windMph": 1,
+          "precipChance": 0,
+          "summary": "Mostly Sunny",
+          "hazard": null
+        },
+        "west": {
+          "score": 98,
+          "temperature": 23,
+          "windMph": 5,
+          "precipChance": 0,
+          "summary": "Mostly Sunny",
+          "hazard": null
+        }
+      }
     }
   ],
   "spots": [
-    {
-      "id": "moraine-park",
-      "name": "Moraine Park",
-      "zone": "east",
-      "corridor": "bear-lake",
-      "rank": 100,
-      "place": "Bear Lake Road corridor",
-      "note": "The classic broad-meadow rut view. Strong sightlines and one of the park's best-known elk gathering areas.",
-      "lat": 40.356,
-      "lon": -105.604,
-      "score": 42,
-      "scoreLabel": "Off peak",
-      "access": {
-        "status": "Outside timed-entry hours",
-        "tone": "open",
-        "detail": "The 2026 Bear Lake Road timed-entry season is not active on this date; normal park entrance requirements still apply."
-      },
-      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
-    },
-    {
-      "id": "horseshoe-park",
-      "name": "Horseshoe Park",
-      "zone": "east",
-      "corridor": "rest",
-      "rank": 96,
-      "place": "Fall River / east side",
-      "note": "Wide meadow views with easy roadside observation. A strong alternative when Bear Lake Road access is inconvenient.",
-      "lat": 40.406,
-      "lon": -105.628,
-      "score": 42,
-      "scoreLabel": "Off peak",
-      "access": {
-        "status": "Outside timed-entry hours",
-        "tone": "open",
-        "detail": "The standard 2026 timed-entry season is not active on this date."
-      },
-      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
-    },
-    {
-      "id": "upper-beaver-meadows",
-      "name": "Upper Beaver Meadows",
-      "zone": "east",
-      "corridor": "rest",
-      "rank": 90,
-      "place": "Beaver Meadows / east side",
-      "note": "Open meadow-edge habitat close to Estes Park, useful for an evening or dawn stop without entering Bear Lake Road.",
-      "lat": 40.365,
-      "lon": -105.577,
-      "score": 41,
-      "scoreLabel": "Off peak",
-      "access": {
-        "status": "Outside timed-entry hours",
-        "tone": "open",
-        "detail": "The standard 2026 timed-entry season is not active on this date."
-      },
-      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
-    },
     {
       "id": "harbison-meadow",
       "name": "Harbison Meadow",
@@ -335,7 +278,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 40,
+      "score": 42,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -354,6 +297,63 @@
       "note": "A quieter west-side rut area with broad valley habitat. Stay on established roads and trails during rut closures.",
       "lat": 40.371,
       "lon": -105.853,
+      "score": 42,
+      "scoreLabel": "Off peak",
+      "access": {
+        "status": "Outside timed-entry hours",
+        "tone": "open",
+        "detail": "The standard 2026 timed-entry season is not active on this date."
+      },
+      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
+    },
+    {
+      "id": "moraine-park",
+      "name": "Moraine Park",
+      "zone": "east",
+      "corridor": "bear-lake",
+      "rank": 100,
+      "place": "Bear Lake Road corridor",
+      "note": "The classic broad-meadow rut view. Strong sightlines and one of the park's best-known elk gathering areas.",
+      "lat": 40.356,
+      "lon": -105.604,
+      "score": 40,
+      "scoreLabel": "Off peak",
+      "access": {
+        "status": "Outside timed-entry hours",
+        "tone": "open",
+        "detail": "The 2026 Bear Lake Road timed-entry season is not active on this date; normal park entrance requirements still apply."
+      },
+      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
+    },
+    {
+      "id": "horseshoe-park",
+      "name": "Horseshoe Park",
+      "zone": "east",
+      "corridor": "rest",
+      "rank": 96,
+      "place": "Fall River / east side",
+      "note": "Wide meadow views with easy roadside observation. A strong alternative when Bear Lake Road access is inconvenient.",
+      "lat": 40.406,
+      "lon": -105.628,
+      "score": 40,
+      "scoreLabel": "Off peak",
+      "access": {
+        "status": "Outside timed-entry hours",
+        "tone": "open",
+        "detail": "The standard 2026 timed-entry season is not active on this date."
+      },
+      "closure": "Sep. 1–Oct. 31: designated rut meadows are closed to foot travel from 5:00 PM–10:00 AM. Observe from established roads/trails and posted viewing areas."
+    },
+    {
+      "id": "upper-beaver-meadows",
+      "name": "Upper Beaver Meadows",
+      "zone": "east",
+      "corridor": "rest",
+      "rank": 90,
+      "place": "Beaver Meadows / east side",
+      "note": "Open meadow-edge habitat close to Estes Park, useful for an evening or dawn stop without entering Bear Lake Road.",
+      "lat": 40.365,
+      "lon": -105.577,
       "score": 39,
       "scoreLabel": "Off peak",
       "access": {
@@ -375,7 +375,7 @@
       "note": "The classic broad-meadow rut view. Strong sightlines and one of the park's best-known elk gathering areas.",
       "lat": 40.356,
       "lon": -105.604,
-      "score": 42,
+      "score": 40,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -394,7 +394,7 @@
       "note": "Wide meadow views with easy roadside observation. A strong alternative when Bear Lake Road access is inconvenient.",
       "lat": 40.406,
       "lon": -105.628,
-      "score": 42,
+      "score": 40,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
@@ -413,7 +413,7 @@
       "note": "A west-side meadow just north of Grand Lake with an NPS webcam overlooking the valley.",
       "lat": 40.271,
       "lon": -105.837,
-      "score": 40,
+      "score": 42,
       "scoreLabel": "Off peak",
       "access": {
         "status": "Outside timed-entry hours",
