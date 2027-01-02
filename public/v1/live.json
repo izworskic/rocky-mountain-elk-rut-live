@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:48:42.977Z",
+  "generatedAt": "2027-01-02T03:16:12.443Z",
   "localDate": "2027-01-01",
   "timezone": "America/Denver",
   "title": "Rocky Mountain Elk Rut Live",
@@ -7,18 +7,18 @@
   "dataNote": "Live NWS hourly forecasts are blended with the NPS rut-season baseline for decision support.",
   "errors": [],
   "primary": {
-    "key": "2027-01-01-dusk",
-    "date": "Fri, Jan 1",
-    "ymd": "2027-01-01",
-    "period": "Dusk",
-    "start": "2027-01-01T22:31:53.000Z",
-    "end": "2027-01-02T01:16:53.000Z",
-    "anchor": "2027-01-01T23:46:53.000Z",
-    "startLabel": "3:31 PM MST",
-    "endLabel": "6:16 PM MST",
-    "anchorLabel": "4:46 PM MST",
-    "arrival": "2027-01-01T22:01:53.000Z",
-    "arrivalLabel": "3:01 PM MST",
+    "key": "2027-01-02-dawn",
+    "date": "Sat, Jan 2",
+    "ymd": "2027-01-02",
+    "period": "Dawn",
+    "start": "2027-01-02T13:10:39.000Z",
+    "end": "2027-01-02T15:40:39.000Z",
+    "anchor": "2027-01-02T14:25:39.000Z",
+    "startLabel": "6:10 AM MST",
+    "endLabel": "8:40 AM MST",
+    "anchorLabel": "7:25 AM MST",
+    "arrival": "2027-01-02T12:40:39.000Z",
+    "arrivalLabel": "5:40 AM MST",
     "rutSeasonScore": 14,
     "score": 38,
     "label": "Off peak",
@@ -27,16 +27,16 @@
     "weather": {
       "east": {
         "score": 100,
-        "temperature": 41,
+        "temperature": 35,
         "windMph": 5,
         "precipChance": 0,
-        "summary": "Sunny",
+        "summary": "Mostly Sunny",
         "hazard": null
       },
       "west": {
-        "score": 100,
-        "temperature": 35,
-        "windMph": 4,
+        "score": 98,
+        "temperature": 23,
+        "windMph": 6,
         "precipChance": 0,
         "summary": "Mostly Sunny",
         "hazard": null
@@ -44,43 +44,6 @@
     }
   },
   "windows": [
-    {
-      "key": "2027-01-01-dusk",
-      "date": "Fri, Jan 1",
-      "ymd": "2027-01-01",
-      "period": "Dusk",
-      "start": "2027-01-01T22:31:53.000Z",
-      "end": "2027-01-02T01:16:53.000Z",
-      "anchor": "2027-01-01T23:46:53.000Z",
-      "startLabel": "3:31 PM MST",
-      "endLabel": "6:16 PM MST",
-      "anchorLabel": "4:46 PM MST",
-      "arrival": "2027-01-01T22:01:53.000Z",
-      "arrivalLabel": "3:01 PM MST",
-      "rutSeasonScore": 14,
-      "score": 38,
-      "label": "Off peak",
-      "bestZone": "east",
-      "confidence": "High",
-      "weather": {
-        "east": {
-          "score": 100,
-          "temperature": 41,
-          "windMph": 5,
-          "precipChance": 0,
-          "summary": "Sunny",
-          "hazard": null
-        },
-        "west": {
-          "score": 100,
-          "temperature": 35,
-          "windMph": 4,
-          "precipChance": 0,
-          "summary": "Mostly Sunny",
-          "hazard": null
-        }
-      }
-    },
     {
       "key": "2027-01-02-dawn",
       "date": "Sat, Jan 2",
@@ -261,6 +224,43 @@
           "temperature": 9,
           "windMph": 5,
           "precipChance": 49,
+          "summary": "Chance Light Snow",
+          "hazard": null
+        }
+      }
+    },
+    {
+      "key": "2027-01-04-dusk",
+      "date": "Mon, Jan 4",
+      "ymd": "2027-01-04",
+      "period": "Dusk",
+      "start": "2027-01-04T22:34:30.000Z",
+      "end": "2027-01-05T01:19:30.000Z",
+      "anchor": "2027-01-04T23:49:30.000Z",
+      "startLabel": "3:34 PM MST",
+      "endLabel": "6:19 PM MST",
+      "anchorLabel": "4:49 PM MST",
+      "arrival": "2027-01-04T22:04:30.000Z",
+      "arrivalLabel": "3:04 PM MST",
+      "rutSeasonScore": 14,
+      "score": 34,
+      "label": "Off peak",
+      "bestZone": "east",
+      "confidence": "Lower",
+      "weather": {
+        "east": {
+          "score": 85,
+          "temperature": 30,
+          "windMph": 15,
+          "precipChance": 18,
+          "summary": "Chance Light Snow",
+          "hazard": null
+        },
+        "west": {
+          "score": 89,
+          "temperature": 22,
+          "windMph": 9,
+          "precipChance": 29,
           "summary": "Chance Light Snow",
           "hazard": null
         }
